@@ -138,8 +138,3 @@ This project helped me learn:
 
 ---
 
-# Author
-
-## Jamal Ahmad
-
-Learning AI Automation, Machine Learning, and Full Stack AI Development 🚀
